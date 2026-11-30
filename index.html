@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Aurora - Cafetería Artesanal</title>
+
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="css/normalize.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ENCABEZADO CON NAVEGACIÓN -->
+    <header class="header-principal">
+      <div class="contenedor">
+        <a href="index.html" class="logo">☕ Café Aurora</a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav>
+          <ul class="navegacion-principal" id="navPrincipal">
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <button class="btn-tema" id="btnTema">🌙 Tema</button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="contenedor">
+        <h1>Bienvenido a Café Aurora</h1>
+        <p>
+          El mejor café artesanal de la ciudad, preparado con granos
+          seleccionados y mucho amor.
+        </p>
+        <a href="menu.html" class="boton">Ver Nuestro Menú</a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE NOSOTROS -->
+    <main>
+      <section class="seccion">
+        <div class="contenedor">
+          <h2>Nuestra Historia</h2>
+          <article>
+            <p
+              style="
+                text-align: center;
+                max-width: 80rem;
+                margin: 0 auto;
+                font-size: 1.8rem;
+              "
+            >
+              Café Aurora nació en 2015 con la misión de ofrecer una experiencia
+              única a los amantes del café. Seleccionamos los mejores granos de
+              origen, los tostamos artesanalmente y los preparamos con técnicas
+              que resaltan sus notas únicas. Cada taza es una invitación a
+              disfrutar un momento de paz y placer.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- GALERÍA DE PRODUCTOS DESTACADOS -->
+      <section class="seccion" style="background-color: var(--blanco)">
+        <div class="contenedor">
+          <h2>Productos Destacados</h2>
+          <div class="grid-productos">
+            <article class="producto">
+              <img
+                src="images/cafe1.jpg"
+                alt="Cappuccino artesanal con latte art"
+              />
+              <div class="producto-info">
+                <h3>Cappuccino Clásico</h3>
+                <p>Espresso con leche vaporizada y espuma cremosa.</p>
+                <p class="precio">$3.50</p>
+              </div>
+            </article>
+            <article class="producto">
+              <img src="images/cafe2.jpg" alt="Latte con arte" />
+              <div class="producto-info">
+                <h3>Latte Especial</h3>
+                <p>Café espresso con leche y un toque de vainilla.</p>
+                <p class="precio">$4.00</p>
+              </div>
+            </article>
+            <article class="producto">
+              <img src="images/cafe3.jpg" alt="Postre de chocolate" />
+              <div class="producto-info">
+                <h3>Cheesecake de Café</h3>
+                <p>Delicioso postre con base de galleta y café.</p>
+                <p class="precio">$5.50</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="contenedor">
+        <p>&copy; 2026 Café Aurora. Todos los derechos reservados.</p>
+        <p>
+          Desarrollado por: <strong>Rodríguez Cabello Freddy</strong> |
+          Universidad de Guayaquil
+        </p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

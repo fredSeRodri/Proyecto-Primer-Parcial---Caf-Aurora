@@ -1,0 +1,457 @@
+/* 
+   VARIABLES CSS (Custom Properties) */
+:root {
+  --blanco: #ffffff;
+  --crema: #f5f0e8;
+  --oscuro: #2c1810;
+  --primario: #6f4e37;      /* Marrón café */
+  --secundario: #d4a574;    /* Dorado caramelo */
+  --acento: #c9a96e;        /* Dorado claro */
+  --gris: #757575;
+  --texto: #333333;
+}
+
+/* 
+   RESET Y CONFIGURACIÓN BASE (Nivel repositorio) */
+html {
+  font-size: 62.5%; /* 1rem = 10px para facilitar cálculos */
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-size: 1.6rem; /* 16px */
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--crema);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* 
+   TIPOGRAFÍA */
+h1 { font-size: 3.8rem; }
+h2 { font-size: 2.8rem; }
+h3 { font-size: 1.8rem; }
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--oscuro);
+  text-align: center;
+}
+
+/* 
+   CONTENEDOR PRINCIPAL */
+.contenedor {
+  width: 100%;
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* 
+   ENCABEZADO Y NAVEGACIÓN */
+.header-principal {
+  background-color: var(--oscuro);
+  padding: 2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.header-principal .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--secundario);
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navegacion-principal {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navegacion-principal a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+}
+
+.navegacion-principal a:hover,
+.navegacion-principal a.activo {
+  background-color: var(--secundario);
+  color: var(--oscuro);
+}
+
+/* Botón hamburguesa (móvil) */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--blanco);
+  font-size: 2.4rem;
+  cursor: pointer;
+}
+
+/* 
+   HERO SECTION */
+.hero {
+  background-image: linear-gradient(rgba(44, 24, 16, 0.6), rgba(44, 24, 16, 0.6)), url('../images/hero-cafe.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 60rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--blanco);
+}
+
+.hero h1 {
+  color: var(--blanco);
+  font-size: 4.8rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  font-size: 2rem;
+  max-width: 60rem;
+  margin: 0 auto 2rem auto;
+}
+
+.boton {
+  display: inline-block;
+  background-color: var(--secundario);
+  color: var(--oscuro);
+  padding: 1.2rem 3rem;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: var(--acento);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* 
+   SECCIONES GENERALES */
+.seccion {
+  padding: 6rem 0;
+}
+
+.seccion h2 {
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.seccion h2::after {
+  content: '';
+  display: block;
+  width: 8rem;
+  height: 0.4rem;
+  background-color: var(--secundario);
+  margin: 1rem auto 0;
+}
+
+/* 
+   GRID DE PRODUCTOS (Galería) */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+  gap: 3rem;
+}
+
+.producto {
+  background-color: var(--blanco);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+}
+
+.producto img {
+  width: 100%;
+  height: 25rem;
+  object-fit: cover;
+}
+
+.producto-info {
+  padding: 2rem;
+  text-align: center;
+}
+
+.producto-info h3 {
+  color: var(--primario);
+  margin-bottom: 1rem;
+}
+
+.producto-info .precio {
+  color: var(--secundario);
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* 
+   ACORDEÓN (Menú interactivo)*/
+.acordeon {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.acordeon-item {
+  background-color: var(--blanco);
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.acordeon-header {
+  padding: 2rem;
+  background-color: var(--primario);
+  color: var(--blanco);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.8rem;
+  transition: background-color 0.3s ease;
+}
+
+.acordeon-header:hover {
+  background-color: var(--oscuro);
+}
+
+.acordeon-header::after {
+  content: '+';
+  font-size: 2.4rem;
+  transition: transform 0.3s ease;
+}
+
+.acordeon-item.activo .acordeon-header::after {
+  content: '−';
+}
+
+.acordeon-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding: 0 2rem;
+}
+
+.acordeon-item.activo .acordeon-content {
+  max-height: 30rem;
+  padding: 2rem;
+}
+
+/* 
+   FORMULARIO DE CONTACTO*/
+.formulario {
+  background-color: var(--blanco);
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 4rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.formulario fieldset {
+  border: none;
+}
+
+.formulario legend {
+  font-size: 2.4rem;
+  color: var(--primario);
+  font-weight: bold;
+  margin-bottom: 2rem;
+  width: 100%;
+  text-align: center;
+}
+
+.campo {
+  margin-bottom: 2rem;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--oscuro);
+}
+
+.input-text {
+  width: 100%;
+  padding: 1.2rem;
+  border: 2px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 1.6rem;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.input-text:focus {
+  outline: none;
+  border-color: var(--secundario);
+}
+
+.formulario .boton {
+  width: 100%;
+  font-size: 1.8rem;
+}
+
+/* Mensajes de validación */
+.error {
+  background-color: #dc3545;
+  color: var(--blanco);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.correcto {
+  background-color: #28a745;
+  color: var(--blanco);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* 
+   FOOTER */
+.footer {
+  background-color: var(--oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 3rem 2rem;
+  margin-top: 4rem;
+}
+
+.footer a {
+  color: var(--secundario);
+  text-decoration: none;
+}
+
+/* 
+   TEMA OSCURO (JavaScript) */
+body.tema-oscuro {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.tema-oscuro h1,
+body.tema-oscuro h2,
+body.tema-oscuro h3 {
+  color: var(--secundario);
+}
+
+body.tema-oscuro .producto,
+body.tema-oscuro .formulario,
+body.tema-oscuro .acordeon-item {
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+}
+
+/* Botón de cambio de tema */
+.btn-tema {
+  background: none;
+  border: 2px solid var(--secundario);
+  color: var(--secundario);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 1.4rem;
+  transition: all 0.3s ease;
+}
+
+.btn-tema:hover {
+  background-color: var(--secundario);
+  color: var(--oscuro);
+}
+
+/* 
+   MEDIA QUERIES (Diseño Responsivo) */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navegacion-principal {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--oscuro);
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1rem;
+  }
+
+  .navegacion-principal.activo {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero p {
+    font-size: 1.6rem;
+  }
+
+  .formulario {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 40rem;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .grid-productos {
+    grid-template-columns: 1fr;
+  }
+}

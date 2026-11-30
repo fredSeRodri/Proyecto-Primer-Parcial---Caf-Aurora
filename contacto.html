@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Café Aurora</title>
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="contenedor">
+        <a href="index.html" class="logo">☕ Café Aurora</a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav>
+          <ul class="navegacion-principal" id="navPrincipal">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+          </ul>
+        </nav>
+        <button class="btn-tema" id="btnTema">🌙 Tema</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="seccion">
+        <div class="contenedor">
+          <h2>Contáctanos</h2>
+          <p style="text-align: center; font-size: 1.8rem; margin-bottom: 4rem">
+            ¿Tienes alguna pregunta o quieres hacer una reserva? Escríbenos.
+          </p>
+
+          <form class="formulario" id="formularioContacto" novalidate>
+            <fieldset>
+              <legend>Formulario de Contacto</legend>
+
+              <div class="campo">
+                <label for="nombre">Nombre Completo:</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  class="input-text"
+                  placeholder="Ej. Juan Pérez"
+                  required
+                />
+              </div>
+
+              <div class="campo">
+                <label for="email">Correo Electrónico:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="input-text"
+                  placeholder="ejemplo@correo.com"
+                  required
+                />
+              </div>
+
+              <div class="campo">
+                <label for="telefono">Teléfono:</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  class="input-text"
+                  placeholder="0991234567"
+                  required
+                />
+              </div>
+
+              <div class="campo">
+                <label for="mensaje">Mensaje:</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  class="input-text"
+                  rows="4"
+                  placeholder="Escribe tu mensaje aquí..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="boton">Enviar Mensaje</button>
+
+              <div id="mensajeFormulario"></div>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contenedor">
+        <p>&copy; 2026 Café Aurora. Todos los derechos reservados.</p>
+        <p>
+          Desarrollado por: <strong>Rodríguez Cabello Freddy</strong> |
+          Universidad de Guayaquil
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
