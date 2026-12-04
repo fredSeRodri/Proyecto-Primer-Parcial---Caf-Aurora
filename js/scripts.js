@@ -12,9 +12,9 @@ if (menuToggle) {
   });
 }
 
-// ==========================================
+
 // 2. CAMBIO DE TEMA (Claro/Oscuro)
-// ==========================================
+
 const btnTema = document.getElementById("btnTema");
 
 if (btnTema) {
@@ -30,9 +30,9 @@ if (btnTema) {
   });
 }
 
-// ==========================================
+
 // 3. ACORDEÓN INTERACTIVO (Página Menú)
-// ==========================================
+
 const acordeonItems = document.querySelectorAll(".acordeon-item");
 
 acordeonItems.forEach(function (item) {
@@ -51,9 +51,9 @@ acordeonItems.forEach(function (item) {
   });
 });
 
-// ==========================================
+
 // 4. VALIDACIÓN DE FORMULARIO (Página Contacto)
-// ==========================================
+
 const formulario = document.getElementById("formularioContacto");
 const mensajeDiv = document.getElementById("mensajeFormulario");
 
@@ -159,9 +159,9 @@ function validarEmail(email) {
   return regex.test(email);
 }
 
-// ==========================================
+
 // 5. ANIMACIÓN AL HACER SCROLL
-// ==========================================
+
 window.addEventListener("scroll", function () {
   const header = document.querySelector(".header-principal");
 
